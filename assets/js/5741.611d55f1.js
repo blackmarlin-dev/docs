@@ -1,0 +1,1 @@
+(Array.isArray(globalThis.webpackChunkblack_marlin_docs)?globalThis.webpackChunkblack_marlin_docs:globalThis.webpackChunkblack_marlin_docs=[]).push([[5741],{45741(){}}]);

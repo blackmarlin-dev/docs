@@ -1,0 +1,1 @@
+"use strict";(Array.isArray(globalThis.webpackChunkblack_marlin_docs)?globalThis.webpackChunkblack_marlin_docs:globalThis.webpackChunkblack_marlin_docs=[]).push([[4921],{41597(a){a.exports=JSON.parse('{"name":"@easyops-cn/docusaurus-search-local","id":"default"}')}}]);
